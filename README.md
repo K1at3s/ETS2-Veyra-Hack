@@ -1,5 +1,11 @@
 # Veyra 0.9
 
+<p align="center">
+  <a href="https://buymeacoffee.com/haki27">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
+  </a>
+</p>
+
 Native C++20 / Windows x64 panel with Turkish and English UI.
 Independent project; not affiliated with HaulMP or SCS Software.
 
@@ -194,9 +200,3 @@ https://github.com/K1at3s/ETS2-Veyra-Hack.git
 
 A redistribution license has not been selected. Choose one before release.
 Further notes: [BUILDING.md](BUILDING.md).
-
-<p align="center">
-  <a href="https://buymeacoffee.com/haki27">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
-  </a>
-</p>
