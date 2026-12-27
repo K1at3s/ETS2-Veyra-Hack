@@ -1,10 +1,6 @@
 # Veyra 0.9
 
-<p align="center">
-  <a href="https://buymeacoffee.com/haki27">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
-  </a>
-</p>
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/haki27)
 
 Native C++20 / Windows x64 panel with Turkish and English UI.
 Independent project; not affiliated with HaulMP or SCS Software.
