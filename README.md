@@ -166,7 +166,6 @@ trainer binaries are bundled.
 | tools/create-icon.ps1 | Optional icon regeneration |
 | build-msvc.cmd | Direct MSVC build and tests |
 | CMakeLists.txt | CMake targets and CTest |
-| .github/workflows/build.yml | Windows build/test workflow |
 | publish-github.ps1 | Explicit source publication script |
 
 ## Publish / GitHub'a gönderme
